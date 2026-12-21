@@ -158,6 +158,7 @@ Full server walkthroughs:
 - [Google Calendar MCP server guide](https://ayush7614.github.io/mcp-wormhole/#/servers/google-calendar/guide)
 - [Linear MCP server guide](https://ayush7614.github.io/mcp-wormhole/#/servers/linear/guide)
 - [Cloudflare MCP server guide](https://ayush7614.github.io/mcp-wormhole/#/servers/cloudflare/guide)
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
